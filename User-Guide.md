@@ -46,7 +46,7 @@ The table below describes the item filter modes at a high level.
 
 |              | None     | Minimal/Moderate**      | Aggressive      |
 |--------------|----------|-------------------------|-----------------|
-| Gold         | Show all |         3000+           | 3000+           |
+| Gold         | 100+ after lvl 3, 1000+ after lvl 20|         3000+           | 3000+           |
 | Potions      | Show all |         Super+          | Super+          |
 | Arrows       | Show     |         Hide            | Hide            |
 | Gems         | Show all |         Show all        | Flawless+       |
