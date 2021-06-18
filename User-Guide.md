@@ -1,5 +1,8 @@
 # Slash Diablo Default Maphack Config User Guide
 
+## All changes to BH.cfg [logged here](https://github.com/BeLikeLeBron/bhconfig#lebrons-bhcfg-compared-to-m81s-last-config-v259-slashdiablo-default) if you'd like an overview vs M81's slashdiablo default
+
+
 ## Acknowledgements
 Thanks to KevinVickers for his initial draft of this guide!
 
@@ -47,19 +50,19 @@ The table below describes the item filter modes at a high level.
 |              | None     | Minimal/Moderate**      | Aggressive      |
 |--------------|----------|-------------------------|-----------------|
 | Gold         | 100+ after lvl 3, 1000+ after lvl 20|         3000+           | 3000+           |
-| Potions      | Show all |         Super+          | Super+          |
+| Potions      | Show all |         Super+, based on lvl          | Super+, based on lvl          |
 | Arrows       | Show     |         Hide            | Hide            |
 | Gems         | Show all |         Show all        | Flawless+       |
 | Runes        | Show all |         Show all        | Show all        |
 | Inferior     | Show all |         Whitelist only* | Whitelist only* |
 | White Items  | Show all |         Hide useless    | Whitelist only* |
 | Magic Items  | Show all |         Hide useless    | Whitelist only* |
-| Rare Items   | Show all |         Show all        | Whitelist only* |
+| Rare Items   | Show all |         Hide useless non eth    | Whitelist only* |
 | Sets/Uniques | Show all |         Show all        | Show all        |
 
 \* See below.
 
-\*\* The minimal and moderate options are identical in terms of item filtering, but Minimal mode and lower enable notifications on crafting materials. See the Item Tiers System section for details.
+\*\* The minimal and moderate options are close to identical in terms of item filtering, some rares are hidden in filtlvl 2 and not 1 but it's minimal. Minimal mode and lower enable notifications on crafting materials. See the Item Tiers System section for details.
 
 Notes on the above table:
 * For gold, 3000+ means all gold piles of at least 3000 are shown.
@@ -135,6 +138,8 @@ Gems and crafting runes also get some special treatment. Flawless gems get a sma
 ![gems](https://i.imgur.com/8EdI1Qa.png)
 
 Ral runes get a small, green map box, and Hel runes get a small, gold map box.
+
+Spirit and insight runes get small map boxes if filter level 0 and 1.
 
 The small map boxes do not generate notifications, are unconditional, and cannot be disabled with the “Ping Tiers” setting.
 
